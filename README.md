@@ -1,5 +1,10 @@
 # liga-pontos-front
 
+> **English summary**
+> Liga Pontos is real-time multiplayer dots-and-boxes for 2–4 players: connect neighboring dots, close a box to keep it and play again.
+> Built with Svelte 5, Vite, socket.io-client, and Vitest. It talks to a shared Node.js/Socket.IO game server (private repo) and reuses the [arcade-hub-ui](https://github.com/Gabryelryba/arcade-hub-ui) package.
+> **Play it:** https://liga-pontos.onrender.com
+
 Liga Pontos é um site independente: o jogo de pontinhos para 2 a 4 jogadores. Cada um liga dois pontos vizinhos por vez; quem fecha um quadrado fica com ele e joga de novo. Ganha quem fechar mais quadrados.
 
 Este repositório é só o site do jogo. O servidor é o [arcade-hub-back](https://github.com/Gabryelryba/arcade-hub-back) (id do jogo: `dotz`), compartilhado com os outros jogos. O código comum (componentes, socket, i18n, estilos) vem do pacote [arcade-hub-ui](https://github.com/Gabryelryba/arcade-hub-ui).
